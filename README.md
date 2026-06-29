@@ -61,13 +61,6 @@ The validation should:
 
 This assessment does not approve recurring ingestion or model-training use. It identifies the most reasonable next source to validate after the data-use boundary is confirmed.
 
-## Files to Review First
-
-For a quick review, start with:
-
-1. `report/Data_Source_Feasibility_Assessment_final.pdf`
-2. `scorecard/Evidence log and Scorecard.xlsx`
-3. Screenshots in the `evidence/` folder
 
 ## Author
 
