@@ -17,7 +17,7 @@ Amazon has the highest business value and strong product-review metadata, but I 
 | `report/` | Final assessment report summarizing the research, findings, and recommendation. |
 | `scorecard/` | Evidence log and scorecard workbook with source-by-source observations and ratings. |
 | `evidence/` | Screenshots and supporting evidence referenced in the evidence log. |
-| `notes/` | Any additional research notes or supporting documentation. |
+
 
 ## Sources Reviewed
 
