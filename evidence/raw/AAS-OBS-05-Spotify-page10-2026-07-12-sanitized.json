@@ -1,0 +1,324 @@
+{
+  "app": "Spotify",
+  "app_id": "324684580",
+  "storefront": "us",
+  "page": 10,
+  "url": "https://itunes.apple.com/us/rss/customerreviews/page=10/id=324684580/sortby=mostrecent/json",
+  "collected_at_utc": "2026-07-12T19:49:17+00:00",
+  "status": 200,
+  "content_type": "text/javascript; charset=UTF-8",
+  "response_sha256": "17309c07ecf32be0ec8c146beaa9f4d960cc7ceb501888dbdade4fa2d04b5ad2",
+  "records": [
+    {
+      "review_id": "14284729869",
+      "updated": "2026-07-09T21:44:03-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284722977",
+      "updated": "2026-07-09T21:41:10-07:00",
+      "rating": "3",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284701877",
+      "updated": "2026-07-09T21:32:12-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284697883",
+      "updated": "2026-07-09T21:30:32-07:00",
+      "rating": "3",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284696075",
+      "updated": "2026-07-09T21:29:47-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284692247",
+      "updated": "2026-07-09T21:28:10-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284684568",
+      "updated": "2026-07-09T21:24:58-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284669601",
+      "updated": "2026-07-09T21:18:41-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284668393",
+      "updated": "2026-07-09T21:18:10-07:00",
+      "rating": "4",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284652623",
+      "updated": "2026-07-09T21:11:34-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284628301",
+      "updated": "2026-07-09T21:01:30-07:00",
+      "rating": "1",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284627353",
+      "updated": "2026-07-09T21:01:07-07:00",
+      "rating": "3",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284620860",
+      "updated": "2026-07-09T20:58:24-07:00",
+      "rating": "1",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284618649",
+      "updated": "2026-07-09T20:57:28-07:00",
+      "rating": "3",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284612908",
+      "updated": "2026-07-09T20:55:05-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284583271",
+      "updated": "2026-07-09T20:42:49-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284581753",
+      "updated": "2026-07-09T20:42:11-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284561249",
+      "updated": "2026-07-09T20:33:58-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284559684",
+      "updated": "2026-07-09T20:33:22-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284552692",
+      "updated": "2026-07-09T20:30:31-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284532052",
+      "updated": "2026-07-09T20:22:12-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284525772",
+      "updated": "2026-07-09T20:19:43-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284518202",
+      "updated": "2026-07-09T20:16:43-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284513931",
+      "updated": "2026-07-09T20:15:05-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284484430",
+      "updated": "2026-07-09T20:03:29-07:00",
+      "rating": "4",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284475282",
+      "updated": "2026-07-09T20:00:03-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284466140",
+      "updated": "2026-07-09T19:56:31-07:00",
+      "rating": "1",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284452004",
+      "updated": "2026-07-09T19:51:04-07:00",
+      "rating": "2",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284449077",
+      "updated": "2026-07-09T19:49:55-07:00",
+      "rating": "3",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284446291",
+      "updated": "2026-07-09T19:48:48-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284436757",
+      "updated": "2026-07-09T19:45:08-07:00",
+      "rating": "2",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284436550",
+      "updated": "2026-07-09T19:45:03-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284433979",
+      "updated": "2026-07-09T19:44:05-07:00",
+      "rating": "3",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284419912",
+      "updated": "2026-07-09T19:38:34-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284414880",
+      "updated": "2026-07-09T19:36:42-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284409104",
+      "updated": "2026-07-09T19:34:27-07:00",
+      "rating": "1",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284401340",
+      "updated": "2026-07-09T19:31:28-07:00",
+      "rating": "1",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284400898",
+      "updated": "2026-07-09T19:31:19-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284398711",
+      "updated": "2026-07-09T19:30:27-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284381038",
+      "updated": "2026-07-09T19:23:40-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284378990",
+      "updated": "2026-07-09T19:22:54-07:00",
+      "rating": "4",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284375791",
+      "updated": "2026-07-09T19:21:41-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284360373",
+      "updated": "2026-07-09T19:15:55-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284356312",
+      "updated": "2026-07-09T19:14:24-07:00",
+      "rating": "4",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284353492",
+      "updated": "2026-07-09T19:13:19-07:00",
+      "rating": "4",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284349250",
+      "updated": "2026-07-09T19:11:42-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284347909",
+      "updated": "2026-07-09T19:11:13-07:00",
+      "rating": "4",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284339109",
+      "updated": "2026-07-09T19:07:54-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284337000",
+      "updated": "2026-07-09T19:07:06-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    },
+    {
+      "review_id": "14284329229",
+      "updated": "2026-07-09T19:04:13-07:00",
+      "rating": "5",
+      "version": "9.1.62"
+    }
+  ],
+  "entry_count": 50,
+  "first_review_id": "14284729869",
+  "first_updated": "2026-07-09T21:44:03-07:00",
+  "last_review_id": "14284329229",
+  "last_updated": "2026-07-09T19:04:13-07:00",
+  "field_set": [
+    "review_id",
+    "updated",
+    "rating",
+    "version"
+  ]
+}

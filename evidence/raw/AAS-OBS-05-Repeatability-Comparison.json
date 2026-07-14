@@ -1,0 +1,175 @@
+{
+  "evidence_id": "AAS-OBS-05",
+  "comparison_dates": [
+    "2026-07-08",
+    "2026-07-12"
+  ],
+  "method": "Compared the July 8 page-level evidence with a July 12 repeat request. The saved July 12 files retain IDs, timestamps, ratings, versions, and request metadata only.",
+  "apps": {
+    "Spotify": {
+      "pages": {
+        "1": {
+          "prior_status": 200,
+          "current_status": 200,
+          "prior_entry_count": 50,
+          "current_entry_count": 50,
+          "prior_first_review_id": "14275250992",
+          "current_first_review_id": "14289955980",
+          "prior_first_updated": "2026-07-07T12:40:08-07:00",
+          "current_first_updated": "2026-07-11T05:30:45-07:00",
+          "same_first_review": false,
+          "field_structure_preserved": true,
+          "prior_id_count": 50,
+          "current_id_count": 50,
+          "overlap_count": 0,
+          "new_current_ids_count": 50
+        },
+        "2": {
+          "prior_status": 200,
+          "current_status": 200,
+          "prior_entry_count": 50,
+          "current_entry_count": 50,
+          "prior_first_review_id": "14274705549",
+          "current_first_review_id": "14288776511",
+          "prior_first_updated": "2026-07-07T09:44:29-07:00",
+          "current_first_updated": "2026-07-10T21:45:20-07:00",
+          "same_first_review": false,
+          "field_structure_preserved": true
+        },
+        "10": {
+          "prior_status": 200,
+          "current_status": 200,
+          "prior_entry_count": 50,
+          "current_entry_count": 50,
+          "prior_first_review_id": "14270001767",
+          "current_first_review_id": "14284729869",
+          "prior_first_updated": "2026-07-06T06:34:03-07:00",
+          "current_first_updated": "2026-07-09T21:44:03-07:00",
+          "same_first_review": false,
+          "field_structure_preserved": true
+        },
+        "11": {
+          "prior_status": 400,
+          "current_status": 400,
+          "prior_entry_count": null,
+          "current_entry_count": 0,
+          "prior_first_review_id": null,
+          "current_first_review_id": null,
+          "prior_first_updated": null,
+          "current_first_updated": null,
+          "same_first_review": true,
+          "field_structure_preserved": null
+        }
+      }
+    },
+    "Duolingo": {
+      "pages": {
+        "1": {
+          "prior_status": 200,
+          "current_status": 200,
+          "prior_entry_count": 50,
+          "current_entry_count": 50,
+          "prior_first_review_id": "14275263221",
+          "current_first_review_id": "14244112003",
+          "prior_first_updated": "2026-07-07T12:44:16-07:00",
+          "current_first_updated": "2026-06-30T00:52:31-07:00",
+          "same_first_review": false,
+          "field_structure_preserved": true
+        },
+        "2": {
+          "prior_status": 200,
+          "current_status": 200,
+          "prior_entry_count": 50,
+          "current_entry_count": 50,
+          "prior_first_review_id": "14274452270",
+          "current_first_review_id": "14243029941",
+          "prior_first_updated": "2026-07-07T08:31:48-07:00",
+          "current_first_updated": "2026-06-29T17:46:44-07:00",
+          "same_first_review": false,
+          "field_structure_preserved": true
+        },
+        "10": {
+          "prior_status": 200,
+          "current_status": 200,
+          "prior_entry_count": 50,
+          "current_entry_count": 50,
+          "prior_first_review_id": "14267536401",
+          "current_first_review_id": "14282095139",
+          "prior_first_updated": "2026-07-05T14:27:31-07:00",
+          "current_first_updated": "2026-07-09T06:42:14-07:00",
+          "same_first_review": false,
+          "field_structure_preserved": true
+        },
+        "11": {
+          "prior_status": 400,
+          "current_status": 400,
+          "prior_entry_count": null,
+          "current_entry_count": 0,
+          "prior_first_review_id": null,
+          "current_first_review_id": null,
+          "prior_first_updated": null,
+          "current_first_updated": null,
+          "same_first_review": true,
+          "field_structure_preserved": null
+        }
+      }
+    },
+    "Reddit": {
+      "pages": {
+        "1": {
+          "prior_status": 200,
+          "current_status": 200,
+          "prior_entry_count": 50,
+          "current_entry_count": 50,
+          "prior_first_review_id": "14275253779",
+          "current_first_review_id": "14251684604",
+          "prior_first_updated": "2026-07-07T12:41:04-07:00",
+          "current_first_updated": "2026-07-01T18:03:18-07:00",
+          "same_first_review": false,
+          "field_structure_preserved": true
+        },
+        "2": {
+          "prior_status": 200,
+          "current_status": 200,
+          "prior_entry_count": 50,
+          "current_entry_count": 50,
+          "prior_first_review_id": "14269537341",
+          "current_first_review_id": "14235385374",
+          "prior_first_updated": "2026-07-06T04:03:44-07:00",
+          "current_first_updated": "2026-06-27T21:12:27-07:00",
+          "same_first_review": false,
+          "field_structure_preserved": true
+        },
+        "10": {
+          "prior_status": 200,
+          "current_status": 200,
+          "prior_entry_count": 0,
+          "current_entry_count": 50,
+          "prior_first_review_id": null,
+          "current_first_review_id": "14190839671",
+          "prior_first_updated": null,
+          "current_first_updated": "2026-06-16T13:26:29-07:00",
+          "same_first_review": false,
+          "field_structure_preserved": true
+        },
+        "11": {
+          "prior_status": 400,
+          "current_status": 400,
+          "prior_entry_count": null,
+          "current_entry_count": 0,
+          "prior_first_review_id": null,
+          "current_first_review_id": null,
+          "prior_first_updated": null,
+          "current_first_updated": null,
+          "same_first_review": true,
+          "field_structure_preserved": null
+        }
+      }
+    }
+  },
+  "decision_checks": {
+    "all_three_apps_page1_page2_successful": true,
+    "saved_field_structure_stable": true,
+    "page11_block_behavior_consistent": true
+  }
+}

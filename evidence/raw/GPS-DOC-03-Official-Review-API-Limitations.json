@@ -1,0 +1,19 @@
+{
+  "evidence_id": "GPS-DOC-03",
+  "source": "Google Play Developer Reply to Reviews API",
+  "url": "https://developers.google.com/android-publisher/reply-to-reviews?hl=en",
+  "checked_on": "2026-07-12",
+  "observations": {
+    "access_scope": "Requires an authorized OAuth client or service account with access to the app.",
+    "release_scope": "Returns feedback for production versions, not alpha or beta versions.",
+    "review_scope": "Returns only reviews that include comments; rating-only feedback is not accessible through this API.",
+    "page_size": "Defaults to 10 reviews per page and supports up to 100 with maxResults.",
+    "history_window": "The API can retrieve only reviews created or modified within the last week.",
+    "pagination": "Uses nextPageToken/token pagination.",
+    "quota": "Review list and individual-review GET requests are limited to 200 per hour per app."
+  },
+  "evidence_files": [
+    "evidence/screenshots/GPS-DOC-03-Review-API-Page-Limit.png",
+    "evidence/screenshots/GPS-DOC-03-Review-API-Window-And-Paging.png"
+  ]
+}

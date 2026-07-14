@@ -1,0 +1,13 @@
+{
+  "app": "Duolingo",
+  "app_id": "570060128",
+  "storefront": "us",
+  "page": 11,
+  "url": "https://itunes.apple.com/us/rss/customerreviews/page=11/id=570060128/sortby=mostrecent/json",
+  "collected_at_utc": "2026-07-12T19:49:17+00:00",
+  "status": 400,
+  "content_type": "text/javascript; charset=UTF-8",
+  "response_sha256": "f075229560d77be2edec569af9702cb7e60d1c86e481f0a1dbdc6ef882c0690f",
+  "records": [],
+  "entry_count": 0
+}

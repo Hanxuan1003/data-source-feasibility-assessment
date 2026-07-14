@@ -1,66 +1,44 @@
 # Data Source Feasibility Assessment
 
-This repository contains my data source feasibility assessment for a recurring customer feedback ingestion pipeline. The assessment compares Amazon, Best Buy, and Yelp based on access, collection feasibility, metadata quality, update potential, maintainability, compliance risk, and customer insight value.
+This repository contains my assessment of potential review sources for a recurring customer feedback pipeline.
+
+The original assessment reviewed Amazon, Best Buy, and Yelp. A focused update was later added to assess the accessibility of Apple App Store and Google Play Store reviews.
 
 ## Summary
 
-The main finding is that **Best Buy is the strongest candidate for a small controlled validation**, but **none of the three sources should be treated as approved for production ingestion yet**.
+Apple is the most reasonable source for one more small reliability validation, but I do not consider it ready for scheduled ingestion. The public RSS route returned structured review batches for Spotify, Duolingo, and Reddit on July 8 and July 12. Review IDs and fields remained usable, but the repeat test also showed inconsistent first-page timestamps and a page-count change. A validation would therefore need a rolling ID window, more than one page, and explicit checks for backward movement.
 
-Best Buy had the most practical evidence for a next-step technical test because review pages were accessible without login and exposed rich product-review fields across multiple sampled products. However, permission and storage rules still need to be confirmed before any recurring collection.
+Google Play public pages and the “Ratings and reviews” modal are useful for manual review. I did not verify a stable public batch or incremental route for arbitrary apps. Google’s documented review API is a separate owner-authorized option: it applies to production releases, returns only reviews with text, is limited to reviews created or modified within the last week, returns up to 100 reviews per page, and has a 200 GET requests per hour per app limit.
 
-Amazon has the highest business value and strong product-review metadata, but I could not confirm an authorized review-level access path. Yelp is not recommended as the Phase I primary source because it is more focused on local service reviews, and its terms and API limitations make recurring review collection difficult without explicit permission.
+The technical findings do not approve long-term storage, recurring collection, or model-training use. Those uses still require a data-use and permission decision.
 
 ## Repository Contents
 
 | Path | Description |
 |---|---|
-| `report/` | Final assessment report summarizing the research, findings, and recommendation. |
-| `scorecard/` | Evidence log and scorecard workbook with source-by-source observations and ratings. |
-| `evidence/` | Screenshots and supporting evidence referenced in the evidence log. |
-
+| `report/` | The original reviewed PDF and the App Review Update in DOCX and PDF. |
+| `scorecard/` | The Evidence Log and source scorecard. |
+| `evidence/screenshots/` | Screenshots referenced by the Evidence Log. |
+| `evidence/raw/` | Saved request summaries and sanitized repeat-collection evidence. |
 
 ## Sources Reviewed
 
-The assessment reviewed three potential data sources:
+- **Amazon**: product pages, review access, PA-API documentation, and the Creators API access path.
+- **Best Buy**: product and review pages, public API documentation, and developer terms.
+- **Yelp**: business pages, Reviews API documentation, Terms of Service, and Open Dataset information.
+- **Apple App Store**: Spotify, Duolingo, and Reddit public pages; App Store Connect documentation; and the public customer-review RSS route.
+- **Google Play Store**: Spotify, Duolingo, and Reddit public pages; the public reviews modal; and the owner-authorized Play Developer API documentation.
 
-- **Amazon**: AirPods product pages, dedicated review pages, PA-API documentation, and Creators API access path.
-- **Best Buy**: AirPods product/review pages, Best Buy public API documentation, and developer terms.
-- **Yelp**: Business pages, Reviews API documentation, Terms of Service, and Open Dataset information.
+## Current Recommendation
 
-## Key Findings
+If the data-use boundary is approved, I recommend one limited Apple reliability test before deciding whether to proceed further.
 
-### Amazon
+- Keep the sample to Spotify, Duolingo, and Reddit and pages 1 and 2.
+- Save review ID, title, body, rating, timestamp, app version, page, source URL, and collection timestamp. Do not save reviewer profile URIs by default.
+- Repeat the same requests at more than one time, deduplicate by review ID, and report overlap, new records, missing pages, and backward timestamp movement.
+- Stop if access controls appear, the response schema changes, the feed becomes unavailable, or permission is not confirmed.
 
-Amazon provides strong product-level context and high-value review metadata, including ASINs, ratings, review text, exact dates, Verified Purchase labels, product variants, and helpful-vote information.
-
-However, the dedicated review page required sign-in during testing, and the available public API documentation did not confirm access to complete review-level text. Amazon should be revisited only if there is an authorized API, licensed provider, or approved data agreement.
-
-### Best Buy
-
-Best Buy showed the strongest evidence for a small validation test. Sampled pages exposed review text, ratings, reviewer names, relative posting times, Verified Purchaser or Incentivized labels, ownership duration, recommendation signals, helpfulness fields, customer images, and possible review identifiers.
-
-The main unresolved issues are permission, storage rights, pagination behavior, exact timestamps, and long-term maintainability. Best Buy is recommended only as a controlled validation candidate, not as an approved production source.
-
-### Yelp
-
-Yelp provides useful customer feedback, but it is a weaker fit for this project because the reviews are mainly local-service or location-based rather than product-based.
-
-The official API appears limited for full review-history collection, webpage scraping is restricted without permission, and the Open Dataset is static and intended for educational use. Yelp is not recommended as the primary Phase I source.
-
-## Recommendation
-
-The recommended next step is to run a small, permission-gated Best Buy validation.
-
-The validation should:
-
-- Use one Best Buy product page.
-- Collect only a small sample, such as 20-50 review records.
-- Confirm whether collection and storage are allowed before testing.
-- Avoid bypassing access controls or using proxies.
-- Check review fields, pagination behavior, duplicate risk, timestamp quality, and whether review identifiers are stable.
-
-This assessment does not approve recurring ingestion or model-training use. It identifies the most reasonable next source to validate after the data-use boundary is confirmed.
-
+Best Buy remains the fallback if Apple is not approved or cannot pass the reliability checks. Google Play should be reconsidered through its documented API only when the project can use an app available to an authorized publisher account.
 
 ## Author
 
