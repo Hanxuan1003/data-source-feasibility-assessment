@@ -1,0 +1,149 @@
+{
+  "validation_id": "AAS-OBS-06",
+  "created_at_utc": "2026-07-24T19:50:11.519317Z",
+  "t0_utc": "2026-07-24T19:50:11Z",
+  "storefront": "us",
+  "apps": {
+    "Spotify": "324684580",
+    "Duolingo": "570060128",
+    "Reddit": "1064216828"
+  },
+  "pages": [
+    1,
+    2,
+    10,
+    11
+  ],
+  "run_offsets_hours": [
+    0,
+    6,
+    24,
+    72
+  ],
+  "request_policy": {
+    "sequential": true,
+    "default_delay_seconds": 1.0,
+    "timeout_seconds": 30,
+    "transient_retry_count": 1,
+    "retry_delay_seconds": 10,
+    "page_11_expected_status": 400
+  },
+  "privacy_policy": {
+    "stored_review_fields": [
+      "review_id",
+      "review_timestamp",
+      "rating",
+      "title",
+      "body",
+      "app_version"
+    ],
+    "excluded": [
+      "author",
+      "link",
+      "profile_uri",
+      "profile_url",
+      "reviewer",
+      "reviewer_nickname",
+      "reviewer_profile"
+    ]
+  },
+  "runs": [
+    {
+      "run_id": "run_1",
+      "offset_hours": 0,
+      "scheduled_at_utc": "2026-07-24T19:50:11Z",
+      "status": "completed",
+      "actual_started_at_utc": "2026-07-24T19:52:19.659440Z",
+      "actual_completed_at_utc": "2026-07-24T19:52:34.205703Z",
+      "schedule_delay_minutes": 2.14,
+      "output_files": [
+        "evidence/raw/AAS-OBS-06-spotify-page1-run_1.json",
+        "evidence/raw/AAS-OBS-06-spotify-page2-run_1.json",
+        "evidence/raw/AAS-OBS-06-spotify-page10-run_1.json",
+        "evidence/raw/AAS-OBS-06-spotify-page11-run_1.json",
+        "evidence/raw/AAS-OBS-06-duolingo-page1-run_1.json",
+        "evidence/raw/AAS-OBS-06-duolingo-page2-run_1.json",
+        "evidence/raw/AAS-OBS-06-duolingo-page10-run_1.json",
+        "evidence/raw/AAS-OBS-06-duolingo-page11-run_1.json",
+        "evidence/raw/AAS-OBS-06-reddit-page1-run_1.json",
+        "evidence/raw/AAS-OBS-06-reddit-page2-run_1.json",
+        "evidence/raw/AAS-OBS-06-reddit-page10-run_1.json",
+        "evidence/raw/AAS-OBS-06-reddit-page11-run_1.json"
+      ],
+      "stop_reason": null
+    },
+    {
+      "run_id": "run_2",
+      "offset_hours": 6,
+      "scheduled_at_utc": "2026-07-25T01:50:11Z",
+      "status": "completed",
+      "actual_started_at_utc": "2026-07-25T01:57:55.534047Z",
+      "actual_completed_at_utc": "2026-07-25T01:58:09.475633Z",
+      "schedule_delay_minutes": 7.74,
+      "output_files": [
+        "evidence/raw/AAS-OBS-06-spotify-page1-run_2.json",
+        "evidence/raw/AAS-OBS-06-spotify-page2-run_2.json",
+        "evidence/raw/AAS-OBS-06-spotify-page10-run_2.json",
+        "evidence/raw/AAS-OBS-06-spotify-page11-run_2.json",
+        "evidence/raw/AAS-OBS-06-duolingo-page1-run_2.json",
+        "evidence/raw/AAS-OBS-06-duolingo-page2-run_2.json",
+        "evidence/raw/AAS-OBS-06-duolingo-page10-run_2.json",
+        "evidence/raw/AAS-OBS-06-duolingo-page11-run_2.json",
+        "evidence/raw/AAS-OBS-06-reddit-page1-run_2.json",
+        "evidence/raw/AAS-OBS-06-reddit-page2-run_2.json",
+        "evidence/raw/AAS-OBS-06-reddit-page10-run_2.json",
+        "evidence/raw/AAS-OBS-06-reddit-page11-run_2.json"
+      ],
+      "stop_reason": null
+    },
+    {
+      "run_id": "run_3",
+      "offset_hours": 24,
+      "scheduled_at_utc": "2026-07-25T19:50:11Z",
+      "status": "completed",
+      "actual_started_at_utc": "2026-07-25T19:52:23.372423Z",
+      "actual_completed_at_utc": "2026-07-25T19:52:37.511229Z",
+      "schedule_delay_minutes": 2.21,
+      "output_files": [
+        "evidence/raw/AAS-OBS-06-spotify-page1-run_3.json",
+        "evidence/raw/AAS-OBS-06-spotify-page2-run_3.json",
+        "evidence/raw/AAS-OBS-06-spotify-page10-run_3.json",
+        "evidence/raw/AAS-OBS-06-spotify-page11-run_3.json",
+        "evidence/raw/AAS-OBS-06-duolingo-page1-run_3.json",
+        "evidence/raw/AAS-OBS-06-duolingo-page2-run_3.json",
+        "evidence/raw/AAS-OBS-06-duolingo-page10-run_3.json",
+        "evidence/raw/AAS-OBS-06-duolingo-page11-run_3.json",
+        "evidence/raw/AAS-OBS-06-reddit-page1-run_3.json",
+        "evidence/raw/AAS-OBS-06-reddit-page2-run_3.json",
+        "evidence/raw/AAS-OBS-06-reddit-page10-run_3.json",
+        "evidence/raw/AAS-OBS-06-reddit-page11-run_3.json"
+      ],
+      "stop_reason": null
+    },
+    {
+      "run_id": "run_4",
+      "offset_hours": 72,
+      "scheduled_at_utc": "2026-07-27T19:50:11Z",
+      "status": "completed",
+      "actual_started_at_utc": "2026-07-27T20:38:11.499916Z",
+      "actual_completed_at_utc": "2026-07-27T20:38:25.509581Z",
+      "schedule_delay_minutes": 48.01,
+      "output_files": [
+        "evidence/raw/AAS-OBS-06-spotify-page1-run_4.json",
+        "evidence/raw/AAS-OBS-06-spotify-page2-run_4.json",
+        "evidence/raw/AAS-OBS-06-spotify-page10-run_4.json",
+        "evidence/raw/AAS-OBS-06-spotify-page11-run_4.json",
+        "evidence/raw/AAS-OBS-06-duolingo-page1-run_4.json",
+        "evidence/raw/AAS-OBS-06-duolingo-page2-run_4.json",
+        "evidence/raw/AAS-OBS-06-duolingo-page10-run_4.json",
+        "evidence/raw/AAS-OBS-06-duolingo-page11-run_4.json",
+        "evidence/raw/AAS-OBS-06-reddit-page1-run_4.json",
+        "evidence/raw/AAS-OBS-06-reddit-page2-run_4.json",
+        "evidence/raw/AAS-OBS-06-reddit-page10-run_4.json",
+        "evidence/raw/AAS-OBS-06-reddit-page11-run_4.json"
+      ],
+      "stop_reason": null
+    }
+  ],
+  "status": "complete"
+}

@@ -1,1 +1,12 @@
 .DS_Store
+validation/node_modules
+validation/__pycache__/
+validation/qa/
+validation/*.collect.lock
+# Local validation records containing review text
+evidence/raw/AAS-OBS-06-*-page*-run_*.json
+
+# Excluded concurrent-collection incident evidence
+validation/incidents/
+# Machine-specific local finalization orchestrator
+validation/finalize_validation.py
