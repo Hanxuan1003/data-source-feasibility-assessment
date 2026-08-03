@@ -1,0 +1,28 @@
+{
+  "generated_at_utc": "2026-08-03T01:12:28.702110Z",
+  "collection_status": "in_progress",
+  "stable_enough_for_database_schema_design": false,
+  "recommendation": "Collection in progress; database schema decision deferred.",
+  "criteria": {
+    "all_runs_complete": false,
+    "request_success_rate": 1.0,
+    "request_success_threshold": 0.95,
+    "successful_response_parse_rate": 1.0,
+    "review_id_completeness_rate": 1.0,
+    "core_field_completeness_rate": 1.0,
+    "core_field_threshold": 0.99,
+    "unexplained_id_conflict_count": 0,
+    "privacy_and_integrity_verified": true
+  },
+  "observed_anomalies": {
+    "backward_rolling_window_events": 0,
+    "page_status_change_events": 0,
+    "page_schema_change_events": 0,
+    "source_order_timestamp_inversions": 0
+  },
+  "language_detection_methods": {
+    "langdetect_seed_0": 1174,
+    "langdetect_unclassified": 3,
+    "too_short": 123
+  }
+}
