@@ -1,0 +1,13 @@
+{
+  "example_type": "sanitized structural example",
+  "warning": "This file is not an untouched source response. Untouched response bytes remain in the gitignored local raw directory.",
+  "sanitized_fields": ["author.name", "author.uri", "title", "content", "link.attributes.href"],
+  "normalized_fields_retained_by_collector": [
+    "review_id",
+    "review_timestamp",
+    "rating",
+    "title",
+    "body",
+    "app_version"
+  ]
+}

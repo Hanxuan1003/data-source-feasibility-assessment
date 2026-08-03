@@ -1,0 +1,19 @@
+{
+  "collection_id": "AAS-PROTOTYPE-01",
+  "apps": [
+    {"name": "Spotify", "app_id": "324684580"},
+    {"name": "Duolingo", "app_id": "570060128"},
+    {"name": "Reddit", "app_id": "1064216828"}
+  ],
+  "storefronts": ["us", "gb", "jp"],
+  "page_range": {"start": 1, "end": 3},
+  "schedule_offsets_hours": [0, 24, 72],
+  "request_policy": {
+    "delay_seconds": 1.0,
+    "timeout_seconds": 30.0,
+    "retry_count": 2,
+    "retry_backoff_seconds": 5.0,
+    "minimum_occasion_separation_hours": 18.0
+  },
+  "output_root": "prototype/data"
+}

@@ -32,6 +32,7 @@ production ingestion, model training, or indefinite storage.
 | `evidence/screenshots/` | Screenshots referenced by the Evidence Log. |
 | `evidence/raw/` | Sanitized earlier evidence and the aggregate AAS-OBS-06 comparison JSON. |
 | `validation/` | Reproducible Apple RSS collector, run manifest, tests, and workbook/report update tools. |
+| `prototype/` | Configurable multi-storefront collector, normalized outputs, EDA notebook, tests, methodology, and decision artifacts. |
 
 ## Public Repository Scope
 
@@ -42,6 +43,12 @@ bodies. The excluded concurrent-run incident files, local QA renders, runtime
 dependencies, lock files, and machine-specific finalization wrapper are also
 not published. Reviewer profile information was not retained in the validation
 evidence.
+
+For the controlled prototype, untouched source responses remain local and
+gitignored. The repository does include the full normalized prototype JSONL
+outputs requested for analysis; these retain public review IDs and text but
+exclude author, profile, URI, and link fields. The raw-response example is
+sanitized and labeled accordingly.
 
 ## Sources Reviewed
 
@@ -69,6 +76,37 @@ If Apple advances, retain a rolling review-ID window, reread more than one page,
 deduplicate by review ID, and monitor access, schema, page counts, empty-page
 transitions, and timestamp movement. Keep reviewer profile information excluded
 by default.
+
+## Controlled Collection and EDA Prototype
+
+The next phase is implemented in `prototype/`. It expands the limited-source
+recommendation into a configurable, controlled collector and an analysis that
+can support a database-schema decision.
+
+The default sample collects Spotify, Duolingo, and Reddit from the US, GB, and
+JP storefronts across pages 1-3 at T0, +24 hours, and +72 hours. Untouched
+response bytes are stored locally under the gitignored `prototype/data/raw/`
+directory. Request metadata and normalized JSONL outputs are separate;
+normalized rows never include author, reviewer-profile, URI, or review-link
+fields.
+
+```bash
+python3 -m prototype.apple_rss init \
+  --config prototype/config/sample_collection.json
+python3 -m prototype.apple_rss collect-due \
+  --manifest prototype/data/run_manifest.json
+python3 -m prototype.apple_rss status \
+  --manifest prototype/data/run_manifest.json
+python3 -m prototype.apple_rss verify \
+  --manifest prototype/data/run_manifest.json
+python3 -m prototype.apple_rss analyze \
+  --manifest prototype/data/run_manifest.json
+```
+
+See `prototype/methodology.md` for the sample design, privacy boundary,
+repeatability measures, EDA definitions, and decision thresholds. The
+repository includes a sanitized raw-response example; it is explicitly not an
+untouched source response.
 
 ## Author
 
