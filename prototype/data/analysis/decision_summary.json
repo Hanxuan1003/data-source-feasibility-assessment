@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-08-03T01:12:28.702110Z",
+  "generated_at_utc": "2026-08-04T01:30:42.789834Z",
   "collection_status": "in_progress",
   "stable_enough_for_database_schema_design": false,
   "recommendation": "Collection in progress; database schema decision deferred.",
@@ -21,8 +21,8 @@
     "source_order_timestamp_inversions": 0
   },
   "language_detection_methods": {
-    "langdetect_seed_0": 1174,
-    "langdetect_unclassified": 3,
-    "too_short": 123
+    "langdetect_seed_0": 2403,
+    "langdetect_unclassified": 5,
+    "too_short": 242
   }
 }

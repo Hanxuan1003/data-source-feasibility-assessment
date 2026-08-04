@@ -6,7 +6,7 @@
 | Untouched source response and request metadata | Byte-for-byte local `prototype/data/raw/` response files plus committed request sidecars under `prototype/data/metadata/`. Raw bodies are gitignored because they contain source-supplied author/link data. |
 | Separate normalized output with analysis-only fields | One committed JSONL file per occasion under `prototype/data/normalized/`; normalized schema excludes author/profile/link fields. |
 | Modest multi-App, multi-storefront sample | Spotify, Duolingo, Reddit × US, GB, JP × pages 1-3. |
-| At least three occasions | Manifest schedules T0, +24 hours, and +72 hours; actual times and delays are retained. |
+| At least three occasions | T0 and +24 hours are complete; +72 hours remains scheduled. Actual times and delays are retained in the manifest. |
 | Full repeatability analysis for every App-page combination | `page_window_comparison.csv` contains overlap, new, disappeared, timestamp range, status, schema, and empty-page changes for every App-storefront-page pair. |
 | Rolling multi-page comparison | `rolling_window_comparison.csv` compares complete pages 1-3 ID sets between consecutive occasions. |
 | Review volume and field completeness | `review_volume.csv` and `field_completeness.csv`. |

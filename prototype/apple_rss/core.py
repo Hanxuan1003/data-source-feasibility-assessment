@@ -800,7 +800,7 @@ def _write_csv(path: Path, rows: Sequence[dict[str, Any]], fieldnames: Sequence[
     with tempfile.NamedTemporaryFile(
         "w", encoding="utf-8", newline="", dir=path.parent, prefix=f".{path.name}.", delete=False
     ) as handle:
-        writer = csv.DictWriter(handle, fieldnames=names)
+        writer = csv.DictWriter(handle, fieldnames=names, lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
         temporary = Path(handle.name)
@@ -1021,7 +1021,12 @@ def analyze_collection(manifest_path: Path) -> dict[str, Any]:
                         "prior_http_status": prior_meta.get("http_status"), "current_http_status": current_meta.get("http_status"),
                         "status_changed": prior_meta.get("http_status") != current_meta.get("http_status"),
                         "empty_page_transition": f"{'empty' if prior_meta.get('is_empty', True) else 'non_empty'}_to_{'empty' if current_meta.get('is_empty', True) else 'non_empty'}",
-                        "schema_changed": prior_meta.get("source_schema_fingerprint") != current_meta.get("source_schema_fingerprint"),
+                        "schema_changed": (
+                            not prior_meta.get("is_empty", True)
+                            and not current_meta.get("is_empty", True)
+                            and prior_meta.get("source_schema_fingerprint")
+                            != current_meta.get("source_schema_fingerprint")
+                        ),
                         **_set_metrics(prior_page, current_page),
                     })
                 rolling_rows.append({"prior_run_id": prior_run["run_id"], "current_run_id": current_run["run_id"], "app_name": app["name"], "app_id": app["app_id"], "storefront": storefront, "page_window": f"{manifest['config']['page_range']['start']}-{manifest['config']['page_range']['end']}", **_set_metrics(prior_window, current_window)})

@@ -90,6 +90,12 @@ directory. Request metadata and normalized JSONL outputs are separate;
 normalized rows never include author, reviewer-profile, URI, or review-link
 fields.
 
+T0 and +24-hour occasions are complete: all 54 due requests succeeded and
+returned 2,650 normalized reviews. The first comparison shows sharply different
+window turnover by App/storefront, including zero pages-1-3 ID overlap for
+Spotify-US and Duolingo-US, while Reddit-JP was unchanged. The final database
+schema decision remains deferred until the +72-hour occasion.
+
 ```bash
 python3 -m prototype.apple_rss init \
   --config prototype/config/sample_collection.json
