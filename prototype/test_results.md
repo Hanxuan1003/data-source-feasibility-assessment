@@ -16,32 +16,34 @@ Combined result: PASS — 18 tests, 0 failures, 0 errors
 
 Prototype coverage includes config validation, URL construction, byte-for-byte raw storage, SHA-256 verification, normalization/privacy filtering, transient retry behavior, concurrent lock rejection, due-run/idempotency behavior, page/window set metrics, backward timestamp detection, language short-text handling, tamper detection, and end-to-end analysis over three fixture occasions.
 
-## Artifact verification through +24 hours
+## Final artifact verification
 
 ```text
-Expected request combinations: 81 total; 54 due and collected
-Request metadata files:        54
-Untouched local raw files:     54
-Successful requests:           54
-Normalized reviews:            2,650
-Unique request keys:            54
+Expected request combinations: 81
+Request metadata files:        81
+Untouched local raw files:     81
+Successful requests:           81
+Normalized reviews:            3,900
+Unique request keys:            81
 Integrity/privacy violations:   0
 Verification result:            PASS
 ```
 
 T0 started 5.07 minutes after schedule and returned 1,300 normalized reviews.
 The +24-hour occasion started 23.93 minutes after schedule and returned 1,350.
-Spotify-JP page 1 changed from an accessible empty feed at T0 to 50 reviews at
-+24 hours. This is recorded as an empty-to-non-empty page transition, not as a
-breaking schema change.
+The +72-hour occasion started 46.34 minutes after schedule and returned 1,250.
+Spotify-JP page 1 changed from empty to non-empty; Duolingo-GB page 1 and
+Duolingo-JP page 2 changed from non-empty to empty. All were accessible,
+parseable HTTP 200 responses and are represented explicitly in the analysis.
 
-The first rolling-window comparison found no backward newest-timestamp events,
-source-order inversions, unexplained ID conflicts, access failures, or
-non-empty schema changes. Window overlap varied substantially: Spotify-US and
-Duolingo-US had no IDs in common after 24 hours, while Reddit-JP was unchanged.
-This supports ID-set comparison across multiple pages rather than page- or
-timestamp-based cursor assumptions.
+Across both consecutive comparisons there were no backward newest-timestamp
+events, source-order inversions, unexplained ID conflicts, access failures, or
+non-empty schema changes. Pages-1-3 Jaccard overlap ranged from 0.0 to 1.0
+(median 0.3833). Spotify-US and Duolingo-US had no IDs in common between either
+pair of occasions, while Reddit-JP was unchanged. This supports ID-set
+comparison across multiple pages rather than page- or timestamp-based cursor
+assumptions.
 
 ## Notebook verification
 
-`prototype/notebooks/apple_rss_controlled_collection_eda.ipynb` was executed in place with four successful code cells. It regenerated all analysis CSV/JSON outputs and the review-volume chart. The database-schema decision remains deferred until the +72-hour occasion completes.
+`prototype/notebooks/apple_rss_controlled_collection_eda.ipynb` was executed in place with four successful code cells. It regenerated all analysis CSV/JSON outputs and the review-volume chart. All acceptance criteria passed; the resulting recommendation is to proceed to database schema design with review-ID deduplication, a rolling multi-page window, and anomaly monitoring.

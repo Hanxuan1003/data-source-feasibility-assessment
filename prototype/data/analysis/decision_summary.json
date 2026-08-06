@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-08-04T01:30:42.789834Z",
-  "collection_status": "in_progress",
-  "stable_enough_for_database_schema_design": false,
-  "recommendation": "Collection in progress; database schema decision deferred.",
+  "generated_at_utc": "2026-08-06T01:52:25.425002Z",
+  "collection_status": "complete",
+  "stable_enough_for_database_schema_design": true,
+  "recommendation": "Proceed to database schema design with review-ID deduplication, a rolling multi-page window, and anomaly monitoring.",
   "criteria": {
-    "all_runs_complete": false,
+    "all_runs_complete": true,
     "request_success_rate": 1.0,
     "request_success_threshold": 0.95,
     "successful_response_parse_rate": 1.0,
@@ -21,8 +21,8 @@
     "source_order_timestamp_inversions": 0
   },
   "language_detection_methods": {
-    "langdetect_seed_0": 2403,
-    "langdetect_unclassified": 5,
-    "too_short": 242
+    "langdetect_seed_0": 3519,
+    "langdetect_unclassified": 8,
+    "too_short": 373
   }
 }

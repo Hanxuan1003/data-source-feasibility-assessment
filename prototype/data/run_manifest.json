@@ -73,14 +73,14 @@
       "run_id": "run_3",
       "offset_hours": 72,
       "scheduled_at_utc": "2026-08-06T01:05:04Z",
-      "status": "pending",
-      "actual_started_at_utc": null,
-      "actual_completed_at_utc": null,
-      "schedule_delay_minutes": null,
-      "attempted_request_count": 0,
-      "successful_request_count": 0,
-      "normalized_record_count": 0
+      "status": "completed",
+      "actual_started_at_utc": "2026-08-06T01:51:24.103234Z",
+      "actual_completed_at_utc": "2026-08-06T01:51:59.702041Z",
+      "schedule_delay_minutes": 46.34,
+      "attempted_request_count": 27,
+      "successful_request_count": 27,
+      "normalized_record_count": 1250
     }
   ],
-  "status": "in_progress"
+  "status": "complete"
 }

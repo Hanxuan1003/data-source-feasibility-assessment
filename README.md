@@ -90,11 +90,18 @@ directory. Request metadata and normalized JSONL outputs are separate;
 normalized rows never include author, reviewer-profile, URI, or review-link
 fields.
 
-T0 and +24-hour occasions are complete: all 54 due requests succeeded and
-returned 2,650 normalized reviews. The first comparison shows sharply different
-window turnover by App/storefront, including zero pages-1-3 ID overlap for
-Spotify-US and Duolingo-US, while Reddit-JP was unchanged. The final database
-schema decision remains deferred until the +72-hour occasion.
+All three occasions are complete: all 81 requests succeeded and returned 3,900
+normalized reviews. Review-ID and core-field completeness were both 100%, and
+there were no parse failures, unexplained same-ID conflicts, backward rolling-
+window events, or non-empty schema changes. Page availability was not stable:
+one page changed from empty to non-empty and two changed from non-empty to
+empty. Pages-1-3 Jaccard overlap between occasions ranged from 0.0 to 1.0.
+
+The controlled-prototype conclusion is **proceed to database schema design with
+safeguards**. The schema and collector must deduplicate by review ID, preserve a
+rolling multi-page window, and monitor request status, empty-page transitions,
+schema fingerprints, overlap, and timestamp movement. This remains a design-
+stage recommendation rather than approval for production ingestion.
 
 ```bash
 python3 -m prototype.apple_rss init \
