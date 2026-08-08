@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "collection_id": "AAS-PROTOTYPE-01",
+  "created_at_utc": "2026-08-03T01:05:04.182762Z",
+  "t0_utc": "2026-08-03T01:05:04Z",
+  "config_path": "prototype/config/sample_collection.json",
+  "config": {
+    "collection_id": "AAS-PROTOTYPE-01",
+    "apps": [
+      {
+        "name": "Spotify",
+        "app_id": "324684580"
+      },
+      {
+        "name": "Duolingo",
+        "app_id": "570060128"
+      },
+      {
+        "name": "Reddit",
+        "app_id": "1064216828"
+      }
+    ],
+    "storefronts": [
+      "us",
+      "gb",
+      "jp"
+    ],
+    "page_range": {
+      "start": 1,
+      "end": 3
+    },
+    "schedule_offsets_hours": [
+      0,
+      24,
+      72
+    ],
+    "request_policy": {
+      "delay_seconds": 1.0,
+      "timeout_seconds": 30.0,
+      "retry_count": 2,
+      "retry_backoff_seconds": 5.0,
+      "minimum_occasion_separation_hours": 18.0
+    },
+    "output_root": "prototype/data"
+  },
+  "expected_requests_per_run": 27,
+  "runs": [
+    {
+      "run_id": "run_1",
+      "offset_hours": 0,
+      "scheduled_at_utc": "2026-08-03T01:05:04Z",
+      "status": "completed",
+      "actual_started_at_utc": "2026-08-03T01:10:08.142308Z",
+      "actual_completed_at_utc": "2026-08-03T01:10:42.554272Z",
+      "schedule_delay_minutes": 5.07,
+      "attempted_request_count": 27,
+      "successful_request_count": 27,
+      "normalized_record_count": 1300
+    },
+    {
+      "run_id": "run_2",
+      "offset_hours": 24,
+      "scheduled_at_utc": "2026-08-04T01:05:04Z",
+      "status": "completed",
+      "actual_started_at_utc": "2026-08-04T01:28:59.821325Z",
+      "actual_completed_at_utc": "2026-08-04T01:29:34.760285Z",
+      "schedule_delay_minutes": 23.93,
+      "attempted_request_count": 27,
+      "successful_request_count": 27,
+      "normalized_record_count": 1350
+    },
+    {
+      "run_id": "run_3",
+      "offset_hours": 72,
+      "scheduled_at_utc": "2026-08-06T01:05:04Z",
+      "status": "completed",
+      "actual_started_at_utc": "2026-08-06T01:51:24.103234Z",
+      "actual_completed_at_utc": "2026-08-06T01:51:59.702041Z",
+      "schedule_delay_minutes": 46.34,
+      "attempted_request_count": 27,
+      "successful_request_count": 27,
+      "normalized_record_count": 1250
+    }
+  ],
+  "status": "complete"
+}

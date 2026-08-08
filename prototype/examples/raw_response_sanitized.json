@@ -1,0 +1,19 @@
+{
+  "feed": {
+    "entry": [
+      {
+        "author": {
+          "name": {"label": "[SANITIZED]"},
+          "uri": {"label": "[REMOVED]"}
+        },
+        "id": {"label": "example-review-id"},
+        "updated": {"label": "2026-08-01T12:00:00Z"},
+        "im:rating": {"label": "5"},
+        "title": {"label": "[SANITIZED REVIEW TITLE]"},
+        "content": {"label": "[SANITIZED REVIEW BODY]"},
+        "im:version": {"label": "1.2.3"},
+        "link": {"attributes": {"href": "[REMOVED]"}}
+      }
+    ]
+  }
+}

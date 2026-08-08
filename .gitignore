@@ -10,3 +10,11 @@ evidence/raw/AAS-OBS-06-*-page*-run_*.json
 validation/incidents/
 # Machine-specific local finalization orchestrator
 validation/finalize_validation.py
+
+# Controlled prototype: untouched source responses remain local.
+prototype/data/raw/
+prototype/data/incidents/
+prototype/data/*.collect.lock
+prototype/**/__pycache__/
+prototype/.ipynb_checkpoints/
+prototype/.venv/

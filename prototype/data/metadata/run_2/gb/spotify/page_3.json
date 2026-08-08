@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "collection_id": "AAS-PROTOTYPE-01",
+  "request_key": "run_2|324684580|gb|3",
+  "run_id": "run_2",
+  "app_name": "Spotify",
+  "app_id": "324684580",
+  "storefront": "gb",
+  "page": 3,
+  "request": {
+    "method": "GET",
+    "url": "https://itunes.apple.com/gb/rss/customerreviews/page=3/id=324684580/sortby=mostrecent/json",
+    "user_agent": "DataSourceFeasibilityAssessment/2.0 (controlled prototype)",
+    "timeout_seconds": 30.0
+  },
+  "collected_at_utc": "2026-08-04T01:29:07.413681Z",
+  "http_status": 200,
+  "content_type": "text/javascript; charset=UTF-8",
+  "attempts": [
+    {
+      "attempt": 1,
+      "attempted_at_utc": "2026-08-04T01:29:07.413710Z",
+      "http_status": 200,
+      "elapsed_ms": 302.302,
+      "error_type": null,
+      "error_message": null
+    }
+  ],
+  "raw_path": "prototype/data/raw/run_2/gb/spotify/page_3.response",
+  "raw_byte_count": 37937,
+  "response_sha256": "4e6a21d470a215aa076e4f49f0bda74823377c60e4afad081045c8c7583a9591",
+  "parse_success": true,
+  "parse_error": null,
+  "entry_count": 50,
+  "is_empty": false,
+  "source_schema_fingerprint": "bc3c5f2041830828777277c4a9d9163b3409fe6422bc676c9a8c6e2d81a4b05b",
+  "error": {
+    "type": null,
+    "message": null
+  }
+}

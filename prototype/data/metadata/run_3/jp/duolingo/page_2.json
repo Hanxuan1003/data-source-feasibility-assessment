@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "collection_id": "AAS-PROTOTYPE-01",
+  "request_key": "run_3|570060128|jp|2",
+  "run_id": "run_3",
+  "app_name": "Duolingo",
+  "app_id": "570060128",
+  "storefront": "jp",
+  "page": 2,
+  "request": {
+    "method": "GET",
+    "url": "https://itunes.apple.com/jp/rss/customerreviews/page=2/id=570060128/sortby=mostrecent/json",
+    "user_agent": "DataSourceFeasibilityAssessment/2.0 (controlled prototype)",
+    "timeout_seconds": 30.0
+  },
+  "collected_at_utc": "2026-08-06T01:51:46.730251Z",
+  "http_status": 200,
+  "content_type": "text/javascript; charset=UTF-8",
+  "attempts": [
+    {
+      "attempt": 1,
+      "attempted_at_utc": "2026-08-06T01:51:46.730275Z",
+      "http_status": 200,
+      "elapsed_ms": 208.707,
+      "error_type": null,
+      "error_message": null
+    }
+  ],
+  "raw_path": "prototype/data/raw/run_3/jp/duolingo/page_2.response",
+  "raw_byte_count": 890,
+  "response_sha256": "b67a8538270567f9dc2598681a13155a6db58b8884570f8baf1a76899260ec39",
+  "parse_success": true,
+  "parse_error": null,
+  "entry_count": 0,
+  "is_empty": true,
+  "source_schema_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "error": {
+    "type": null,
+    "message": null
+  }
+}
