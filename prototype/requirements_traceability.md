@@ -1,4 +1,4 @@
-# John Requirements Traceability
+# Requirements Traceability
 
 | Requested item | Implementation and evidence |
 |---|---|

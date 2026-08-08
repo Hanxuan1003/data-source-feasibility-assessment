@@ -2,7 +2,7 @@
 
 ## Automated tests
 
-Executed on 2026-08-02 America/New_York with Python 3.12.
+Final full-suite execution: 2026-08-08 America/New_York with Python 3.12, after the third collection occasion completed.
 
 ```text
 Command: MPLCONFIGDIR=/private/tmp/apple-rss-mpl prototype/.venv/bin/python -m unittest -v prototype.tests.test_core
